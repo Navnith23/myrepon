@@ -8,7 +8,6 @@ from sklearn.preprocessing import StandardScaler
 from sklearn.decomposition import PCA
 from sklearn.cluster import DBSCAN
 from sklearn.metrics import adjusted_rand_score
-
 # Load digits dataset
 digits = load_digits()
 X = digits.data

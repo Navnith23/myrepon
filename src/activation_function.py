@@ -67,7 +67,3 @@ for act in activ:
 # Display comparison
 results_df = pd.DataFrame(result)
 print(results_df.to_string(index=False))
-
-
-
-
