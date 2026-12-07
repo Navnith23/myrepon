@@ -27,7 +27,7 @@ centroids = X[np.random.choice(len(X), k, replace=False)]
 for iteration in range(100):
 
     # Calculate distances and assign clusters
-    distances = np.sqrt(((X[:, np.newaxis] - centroids) ** 2).sum(axis=2))
+    distances = np.sqrt(np.sum((X[:,np.newaxis] - centroids)**2 , axis = 2))
     labels = np.argmin(distances, axis=1)
 
     # Calculate new centroids
