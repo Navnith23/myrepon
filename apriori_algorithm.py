@@ -28,6 +28,7 @@ for item in items:
     if count >= min_support:
         frequent[frozenset([item])] = count
 
+
 k =2 
 while True:
     previous = list(frequent.keys())

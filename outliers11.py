@@ -1,7 +1,6 @@
 import pandas as pd
 data = pd.read_csv('data1.csv')
 columns = data.select_dtypes(include = 'number').columns
-
 for col in columns:
     Q1 = data[col].quantile(0.25)
     Q3 = data[col].quantile(0.75)
@@ -17,4 +16,4 @@ for col in columns:
     print("Upper Bound:", upper)
     print("Number of outliers:", len(outliers))
 
-    print(outliers[column].values)
+    print(outliers[col].values)
